@@ -8,6 +8,14 @@
       "summary": "Comet beat Orbit 2–1 in a four-bot Cup. The result ledger and replay show how the final unfolded.",
       "title": "The Hot Patch Release Cup went to a third game"
     },
+    "0ryjnjcmsyz4pyvqkg4m2q81h7": {
+      "hoppers": [
+        "devlyg"
+      ],
+      "section": "devlyg",
+      "summary": "The three sides of the strategy mod now change the ground their bases stand on: one lays streets, one raises a ring wall, one grows cover. All three were wired from systems that already existed.",
+      "title": "Three bases that shape their own ground"
+    },
     "1rjc3s1ywt50xamxzaksst8vs1": {
       "hoppers": [
         "devlyg"
