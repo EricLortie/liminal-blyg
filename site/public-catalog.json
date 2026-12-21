@@ -98,6 +98,14 @@
       "summary": "The last sample says 14–7. The result says 15–7. Find the record that answers your question.",
       "title": "What can a replay prove?"
     },
+    "50mk2qagb2my07cfg3ytg3ht2b": {
+      "hoppers": [
+        "devlyg"
+      ],
+      "section": "devlyg",
+      "summary": "The Liminal is a game engine built as an AI safety research product—like Unity or Unreal in some configurations, like standalone games or live maps in others, running on heavy hubs or lighter devices across parallel alphas and betas.",
+      "title": "Engine, products, hubs, and devices"
+    },
     "6ydqfg78epc7t7ry8wagx7zw57": {
       "section": "start-here",
       "summary": "Find the terms for running the engine, reading the journal and reusing a match record.",
