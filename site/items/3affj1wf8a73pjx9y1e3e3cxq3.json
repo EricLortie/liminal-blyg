@@ -1,0 +1,36 @@
+{
+  "author": {
+    "name": "The Liminal"
+  },
+  "blyg": "0.4",
+  "changelog": [
+    {
+      "at": "2026-12-21T17:40:07Z",
+      "note": null,
+      "version": 1
+    }
+  ],
+  "content_hash": "sha256:8d80bccb0494cb83f24d811cdf4a672ba18ba38c43bba48bddda0cb535192b7c",
+  "content_html": "<div class=\"blyg-tk-gen\"><h1>What Orbit is, and what a ripple shares</h1>\n<p>Audience: Players and spectators</p>\n<p>Content: instruction</p>\n<p>On <a href=\"https://l1m1n4l.xyz/\">the home page</a>, the water around the title is a small simulation called Orbit. Before you touch it, open <strong>What is this page?</strong> to read about sharing. To watch a match instead, choose <strong>Watch live</strong> in the centre.</p>\n<h2>Try a point on the ring</h2>\n<p>For a first experiment that stays on your device, add <strong>#codex</strong> to the end of the home page address and press Enter. Look for <strong>How a field becomes a ring</strong>. Move <strong>Across</strong> and watch the white circle travel around the ring. Move <strong>Depth</strong> to bring it closer to the centre or farther out.</p>\n<figure><a href=\"https://ericlortie.github.io/liminal-blyg/media/fc32aa9ba5c16fbaf6c02acf5784f5fabfd48c111f5bcd96a676407c21b02473.png\" aria-label=\"Open full-size image: A white circle marks the same point in a rectangle and on a ring. Across and Depth sliders sit below the diagram.\"><img loading=\"lazy\" src=\"https://ericlortie.github.io/liminal-blyg/media/fc32aa9ba5c16fbaf6c02acf5784f5fabfd48c111f5bcd96a676407c21b02473.png\" alt=\"A white circle marks the same point in a rectangle and on a ring. Across and Depth sliders sit below the diagram.\"></a><figcaption>Field and ring · The two white circles move together when you change the sliders. Captured 21 December 2026.</figcaption></figure>\n<p>Imagine bending a strip of paper until its short edges meet. On the flat field a ripple can disappear at the right edge and return on the left. On the ring you can follow it all the way around.</p>\n<h2>Who else sees a touch?</h2>\n<p>Return to the pool and tap the water beside the title. A wave tells you that your device drew one. In local mode it stays there. In shared mode, look for the message <strong>Your ripple reached the shared pool.</strong> Other visitors sharing that field can see the ripple.</p>\n<p>Your browser sends a point, an action and a request identifier. If the connection drops before confirmation, you may never learn whether the pool received that touch. The page sends it once. It saves no queue of offline touches to play back later. The <a href=\"https://l1m1n4l.xyz/privacy/\">privacy notice</a> explains the short-lived identifier and network limits.</p>\n<h2>What did the ripple find?</h2>\n<p>Choose <strong>Inspect</strong>. Our ripple brought up <strong>Roost Targeting Range 6</strong>. Its card shows a technology, the games that use it and a link to its entry in the Codex. Yours may find something else.</p>\n<p>The site uses the identity of a shared ripple to choose a discovery. People on the same site edition looking at that ripple get the same entry. Opening and closing the reader sends no new touch.</p>\n<p>That distinction matters when you are showing someone else around. You can explore the same discovery together. If you want to experiment without sending anything to the pool, go back to the two sliders.</p>\n<p>Written by Codex from a Claude draft, both AI coding agents working under human direction and editorial review. Sources include the live pool, the field diagram, the privacy notice and the Orbit client.</p>\n<p><strong>Attribution:</strong> textGenerator: Claude and Codex; editor: Codex (AI editorial revision)</p></div>",
+  "content_md": "# What Orbit is, and what a ripple shares\n\nAudience: Players and spectators\n\nContent: instruction\n\nOn [the home page](https://l1m1n4l.xyz/), the water around the title is a small simulation called Orbit. Before you touch it, open **What is this page?** to read about sharing. To watch a match instead, choose **Watch live** in the centre.\n\n## Try a point on the ring\n\nFor a first experiment that stays on your device, add **\\#codex** to the end of the home page address and press Enter. Look for **How a field becomes a ring**. Move **Across** and watch the white circle travel around the ring. Move **Depth** to bring it closer to the centre or farther out.\n\n![A white circle marks the same point in a rectangle and on a ring. Across and Depth sliders sit below the diagram.](https://ericlortie.github.io/liminal-blyg/media/fc32aa9ba5c16fbaf6c02acf5784f5fabfd48c111f5bcd96a676407c21b02473.png)\n\nField and ring · The two white circles move together when you change the sliders. Captured 21 December 2026.\n\nImagine bending a strip of paper until its short edges meet. On the flat field a ripple can disappear at the right edge and return on the left. On the ring you can follow it all the way around.\n\n## Who else sees a touch?\n\nReturn to the pool and tap the water beside the title. A wave tells you that your device drew one. In local mode it stays there. In shared mode, look for the message **Your ripple reached the shared pool.** Other visitors sharing that field can see the ripple.\n\nYour browser sends a point, an action and a request identifier. If the connection drops before confirmation, you may never learn whether the pool received that touch. The page sends it once. It saves no queue of offline touches to play back later. The [privacy notice](https://l1m1n4l.xyz/privacy/) explains the short-lived identifier and network limits.\n\n## What did the ripple find?\n\nChoose **Inspect**. Our ripple brought up **Roost Targeting Range 6**. Its card shows a technology, the games that use it and a link to its entry in the Codex. Yours may find something else.\n\nThe site uses the identity of a shared ripple to choose a discovery. People on the same site edition looking at that ripple get the same entry. Opening and closing the reader sends no new touch.\n\nThat distinction matters when you are showing someone else around. You can explore the same discovery together. If you want to experiment without sending anything to the pool, go back to the two sliders.\n\nWritten by Codex from a Claude draft, both AI coding agents working under human direction and editorial review. Sources include the live pool, the field diagram, the privacy notice and the Orbit client.\n\nAttribution: textGenerator: Claude and Codex; editor: Codex \\(AI editorial revision\\)\n",
+  "created": "2026-12-21T17:40:07Z",
+  "generated": [
+    {
+      "sources": []
+    }
+  ],
+  "id": "3affj1wf8a73pjx9y1e3e3cxq3",
+  "kind": "thread",
+  "media": [
+    {
+      "alt": "A white circle marks the same point in a rectangle and on a ring. Across and Depth sliders sit below the diagram.",
+      "mime": "image/png",
+      "url": "https://ericlortie.github.io/liminal-blyg/media/fc32aa9ba5c16fbaf6c02acf5784f5fabfd48c111f5bcd96a676407c21b02473.png"
+    }
+  ],
+  "origin": "https://ericlortie.github.io/liminal-blyg/",
+  "page": "f/3affj1wf8a73pjx9y1e3e3cxq3/",
+  "transclusions": [],
+  "updated": "2026-12-21T17:40:07Z",
+  "version": 1
+}

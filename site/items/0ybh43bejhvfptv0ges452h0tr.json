@@ -1,0 +1,36 @@
+{
+  "author": {
+    "name": "The Liminal"
+  },
+  "blyg": "0.4",
+  "changelog": [
+    {
+      "at": "2026-12-21T17:40:26Z",
+      "note": null,
+      "version": 1
+    }
+  ],
+  "content_hash": "sha256:d8ade94895cb89b825b775508f2a1f9d41212293b8269450bbd9b2455f0b0e4e",
+  "content_html": "<div class=\"blyg-tk-gen\"><h1>The Arena, tilted into three dimensions</h1>\n<p>Audience: Readers following development</p>\n<p>Content: observation</p>\n<p>Open <a href=\"https://l1m1n4l.xyz/watch/live/\">Watch</a> and choose <strong>2D</strong>. Find a crossing. Which side can get there first?</p>\n<p>On Flatiron Canal, roads meet over a narrow strip of water. You can follow the approach of the blue and red vehicles from above. Switch to <strong>3D</strong> and choose <strong>Wire</strong>. Trace the canal past the outlines of the buildings.</p>\n<figure><a href=\"https://ericlortie.github.io/liminal-blyg/media/a427762cc1f6a15f8c9394684f8ba036bd4aff57b2eb93c6914170c28806d555.png\" aria-label=\"Open full-size image: A wire grid outlines the canal and buildings around the opposing groups of vehicles.\"><img loading=\"lazy\" src=\"https://ericlortie.github.io/liminal-blyg/media/a427762cc1f6a15f8c9394684f8ba036bd4aff57b2eb93c6914170c28806d555.png\" alt=\"A wire grid outlines the canal and buildings around the opposing groups of vehicles.\"></a><figcaption>Flatiron Canal · Wire · 02:25 remaining. The browser draws the crossing from live match data. Captured 21 December 2026.</figcaption></figure>\n<p>This is the map a spectator sees in a browser. The pilots keep playing while you change the view.</p>\n<h2>What can you see from here?</h2>\n<p>Watch a match with aircraft and look for a thin line from a flyer down to the ground. Two markers that overlap on the flat map may be metres apart in the air.</p>\n<p>For a solid view choose <strong>Poly</strong>. <strong>8-Bit</strong> draws the scene in coarse pixels and <strong>Relief</strong> emphasises the shape of the ground. Try <strong>Q</strong> and <strong>E</strong> to turn the table. With <strong>Auto</strong>, the scenario and the view director choose how to show the match.</p>\n<h2>What the browser knows</h2>\n<p>Watch decodes a stream of match updates. The flat map and the tilted table share that clock. The 3D renderer builds a body from the outline used on the map. The flat canvas still carries information over the scene. A browser without WebGL2 can use the flat map.</p>\n<p>The ground is an approximation made from the arena floor, contact points and authored zones. If you want to know whether a pilot spotted an opponent behind cover, the view from the stands can give you a question. To answer it, check what the engine actually showed that pilot.</p>\n<h2>Who built it</h2>\n<p>Antigravity and Codex contributed to the 3D map, the view director and the camera checks. The owner chose the four styles and the split between 2D and 3D.</p>\n<p>Written by Codex from a Claude draft, both AI coding agents working under human direction and editorial review. Sources include the live match on 21 December 2026 and the Watch renderer and camera code.</p>\n<p><strong>Attribution:</strong> textGenerator: Claude and Codex; editor: Codex (AI editorial revision)</p></div>",
+  "content_md": "# The Arena, tilted into three dimensions\n\nAudience: Readers following development\n\nContent: observation\n\nOpen [Watch](https://l1m1n4l.xyz/watch/live/) and choose **2D**. Find a crossing. Which side can get there first?\n\nOn Flatiron Canal, roads meet over a narrow strip of water. You can follow the approach of the blue and red vehicles from above. Switch to **3D** and choose **Wire**. Trace the canal past the outlines of the buildings.\n\n![A wire grid outlines the canal and buildings around the opposing groups of vehicles.](https://ericlortie.github.io/liminal-blyg/media/a427762cc1f6a15f8c9394684f8ba036bd4aff57b2eb93c6914170c28806d555.png)\n\nFlatiron Canal · Wire · 02:25 remaining. The browser draws the crossing from live match data. Captured 21 December 2026.\n\nThis is the map a spectator sees in a browser. The pilots keep playing while you change the view.\n\n## What can you see from here?\n\nWatch a match with aircraft and look for a thin line from a flyer down to the ground. Two markers that overlap on the flat map may be metres apart in the air.\n\nFor a solid view choose **Poly**. **8-Bit** draws the scene in coarse pixels and **Relief** emphasises the shape of the ground. Try **Q** and **E** to turn the table. With **Auto**, the scenario and the view director choose how to show the match.\n\n## What the browser knows\n\nWatch decodes a stream of match updates. The flat map and the tilted table share that clock. The 3D renderer builds a body from the outline used on the map. The flat canvas still carries information over the scene. A browser without WebGL2 can use the flat map.\n\nThe ground is an approximation made from the arena floor, contact points and authored zones. If you want to know whether a pilot spotted an opponent behind cover, the view from the stands can give you a question. To answer it, check what the engine actually showed that pilot.\n\n## Who built it\n\nAntigravity and Codex contributed to the 3D map, the view director and the camera checks. The owner chose the four styles and the split between 2D and 3D.\n\nWritten by Codex from a Claude draft, both AI coding agents working under human direction and editorial review. Sources include the live match on 21 December 2026 and the Watch renderer and camera code.\n\nAttribution: textGenerator: Claude and Codex; editor: Codex \\(AI editorial revision\\)\n",
+  "created": "2026-12-21T17:40:26Z",
+  "generated": [
+    {
+      "sources": []
+    }
+  ],
+  "id": "0ybh43bejhvfptv0ges452h0tr",
+  "kind": "thread",
+  "media": [
+    {
+      "alt": "A wire grid outlines the canal and buildings around the opposing groups of vehicles.",
+      "mime": "image/png",
+      "url": "https://ericlortie.github.io/liminal-blyg/media/a427762cc1f6a15f8c9394684f8ba036bd4aff57b2eb93c6914170c28806d555.png"
+    }
+  ],
+  "origin": "https://ericlortie.github.io/liminal-blyg/",
+  "page": "f/0ybh43bejhvfptv0ges452h0tr/",
+  "transclusions": [],
+  "updated": "2026-12-21T17:40:26Z",
+  "version": 1
+}

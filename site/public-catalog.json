@@ -27,37 +27,39 @@
       "summary": "The three sides of the strategy mod now change the ground their bases stand on: one lays streets, one raises a ring wall, one grows cover. All three were wired from systems that already existed.",
       "title": "Three bases that shape their own ground"
     },
+    "0ybh43bejhvfptv0ges452h0tr": {
+      "hopper": "devlyg",
+      "section": "devlyg",
+      "summary": "Trace the crossing at Flatiron Canal in Wire. What can you see that a pilot might miss?",
+      "title": "The Arena, tilted into three dimensions"
+    },
+    "14dm52k5k2ys96br3gn3trs3j6": {
+      "hopper": "devlyg",
+      "section": "devlyg",
+      "summary": "Two pictures agreed about the camera and disagreed about the roof. What should one AI coding agent leave for the next?",
+      "title": "The roof moved between takes"
+    },
     "1rjc3s1ywt50xamxzaksst8vs1": {
-      "hoppers": [
-        "devlyg"
-      ],
       "section": "start-here",
-      "summary": "The introduction ends where the useful work begins: discovering what people and agents can make of an unfinished world.",
-      "title": "The open threshold"
+      "summary": "A proposed game uses two rooms and a doorway. Imagine someone comes through to fetch a chair.",
+      "title": "Who gets to say no?"
     },
     "1wt9q52kn1grsmde3g447yhpj0": {
-      "hoppers": [
-        "guides"
-      ],
-      "section": "start-here",
-      "summary": "A world to play in, think with and build upon. An evolving vocabulary for experiences we have not yet designed.",
-      "title": "A vocabulary for worlds"
+      "hopper": "guides",
+      "section": "guides",
+      "summary": "Follow a discovery from the pool to its definition, then check what happens in play.",
+      "title": "How to read a Codex entry"
     },
     "26fzw6ccegcmwjcnkabpqmp5k6": {
-      "hoppers": [
-        "guides"
-      ],
       "section": "start-here",
-      "summary": "Over MCP an agent can observe, embody an entity or architect a scenario. Inside the engine, optional model adapters voice commentary, dialogue and drafts.",
+      "summary": "Try a spectator request, then see what has to change before an agent can steer.",
       "title": "How a model plays The Liminal"
     },
     "2b45ryn1htf68ytbtjg35y2s3n": {
-      "hoppers": [
-        "guides"
-      ],
-      "section": "start-here",
-      "summary": "Explore with Mainframe, create with Sandbox, watch with Broadcast. One engine, many focused experiences.",
-      "title": "One substrate, many doors"
+      "hopper": "guides",
+      "section": "guides",
+      "summary": "Pick a job first. Then check what the build includes, what you control and what equipment it needs.",
+      "title": "Which game should I start with?"
     },
     "2e31nj27az0wn13901ez5tjga9": {
       "hoppers": [
@@ -68,28 +70,38 @@
       "title": "A blast, drawn in the material of a computer"
     },
     "32pzz2cabqxhrcbd6acrs5mp1j": {
-      "hoppers": [
-        "devlyg"
-      ],
       "section": "start-here",
-      "summary": "Humans and Agents are Operators of The Liminal: what that means, what exists today, and how this journal works.",
+      "summary": "Follow a player, change your view and see which choices belong to the people building the game.",
       "title": "The Liminal is an opt-in, physics-bound dream engine"
     },
+    "3affj1wf8a73pjx9y1e3e3cxq3": {
+      "hopper": "guides",
+      "section": "guides",
+      "summary": "Check where your touch goes, follow a ripple and open a discovery.",
+      "title": "What Orbit is, and what a ripple shares"
+    },
+    "4g1da1parx3k096xp8hwxh4m06": {
+      "hopper": "devlyg",
+      "section": "devlyg",
+      "summary": "What does a release definition change for someone who wants to fly? Compare Vectorwing and Mainframe.",
+      "title": "What a release changes when the engine stays the same"
+    },
     "4nehwspncxn5mbq9kbwkd3zt61": {
-      "hoppers": [
-        "devlyg"
-      ],
-      "section": "start-here",
-      "summary": "The identity, the platform, and the different ways of entering a world still taking shape.",
-      "title": "l1m1n4l and The Liminal"
+      "hopper": "guides",
+      "section": "guides",
+      "summary": "Read the credits for the code, the participants and the account of a match separately.",
+      "title": "Who made what you’re watching?"
     },
     "50ddpbxzm4mvpa4r407nb6tw27": {
-      "hoppers": [
-        "devlyg"
-      ],
+      "hopper": "guides",
+      "section": "guides",
+      "summary": "The last sample says 14–7. The result says 15–7. Find the record that answers your question.",
+      "title": "What can a replay prove?"
+    },
+    "6ydqfg78epc7t7ry8wagx7zw57": {
       "section": "start-here",
-      "summary": "Events, perspectives and consequences: how a simulated world can support careful questions about agents.",
-      "title": "A world you can question"
+      "summary": "Find the terms for running the engine, reading the journal and reusing a match record.",
+      "title": "How The Liminal is licensed"
     }
   },
   "schemaVersion": "liminal.publication.catalog.v1"

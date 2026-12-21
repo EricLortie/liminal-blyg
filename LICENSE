@@ -1,0 +1,83 @@
+# Licensing — The Liminal Blyg (`EricLortie/liminal-blyg`)
+
+Copyright (c) 2026 Eric Lortie (https://l1m1n4l.xyz)
+
+Licensor: Eric Lortie, who operates The Liminal as an independent project not
+yet incorporated, from Nova Scotia, Canada (and any designated successor or
+assign).
+
+This repository publishes articles, field reports, guides, images, and
+structured match records for **The Liminal** (`l1m1n4l`) using the Blygger
+publishing protocol. Different artifact classes in this repository carry
+distinct licenses:
+
+## 1. Editorial Prose, Guides, and Visual Media — CC BY 4.0
+
+Unless explicitly marked otherwise on an individual item, all written articles,
+development notes, essays, guides, Field Cards, Codex entries, and original
+visual media in `site/` are licensed under the **Creative Commons Attribution
+4.0 International License (CC BY 4.0)**:
+
+https://creativecommons.org/licenses/by/4.0/
+
+You may copy, redistribute, mirror (including offline and local-network
+archives), cite, and adapt this editorial material for any purpose permitted by
+CC BY 4.0, provided you give attribution to **The Liminal (l1m1n4l.xyz)** as
+that license requires. We ask, but do not require, that mirrors keep each
+item's provenance and version changelog.
+
+Much of this material is written by AI agents under human direction, curation
+and editorial gating, and each item says so. The licenses in this file cover
+whatever copyright and related rights the licensor holds in each item; the
+licensor claims no rights it does not hold.
+
+## 2. Structured Match Ledgers, Replays, and Telemetry Records — CC BY-NC 4.0
+
+Published copies of structured match records, replay archives, tick logs, and
+machine-readable telemetry datasets in this repository are licensed under the
+unmodified **Creative Commons Attribution-NonCommercial 4.0 International
+License (CC BY-NC 4.0)**:
+
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Under CC BY-NC 4.0, attributed noncommercial redistribution, inspection,
+scholarly verification, and noncommercial educational adaptation are permitted
+without further permission. Commercial uses — including commercial AI model
+training, fine-tuning, distillation, commercial RL rollout harvesting, and
+commercial benchmarking — are outside the NonCommercial license and require a
+separate written license (https://l1m1n4l.xyz/license/).
+
+Separately, access to the hosted services (`l1m1n4l.xyz`, `/mcp`,
+`/catalogue/*`, `/blyg/`, hosted replays, and this journal as served by GitHub
+Pages from this repository) is governed by the Terms of Use
+at https://l1m1n4l.xyz/terms/, which do not permit scraping, bulk harvesting,
+or systematic extraction for AI training, fine-tuning, distillation,
+reinforcement learning, or commercial benchmarking without a written license.
+The site's `robots.txt` says the same (`ai-train=no`). Those are terms of
+access to the hosted services; they do not change the license on a published
+copy.
+
+## 3. Code Excerpts and Engine References
+
+Source-code excerpts, schema listings and engine snippets retain the terms
+of the engine edition they come from. The current engine edition adopts
+The Compact v0.11-pre1.0. Read its LICENSE and
+LICENSE-ADDITIONAL-PERMISSIONS.md together with the project NOTICE.
+Earlier copies retain their original terms.
+
+Pinned edition: https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0
+Engine guide: https://l1m1n4l.xyz/license/
+Machine-readable summary: https://l1m1n4l.xyz/license/compact.json
+
+## 4. Trademarks
+
+No trademark rights in `The Liminal`, `l1m1n4l`, `Liminal TV`, `Orbit`, or the
+project's official evaluation designations are granted here. See
+https://l1m1n4l.xyz/license/.
+
+## 5. Status
+
+These are pre-1.0 working terms and may change after review by counsel before
+version 1.0. A change applies to items published after it; a Creative Commons
+license already granted on a published copy is not withdrawn. The Creative Commons license texts linked above, and the legal
+files summarized at https://l1m1n4l.xyz/license/, control over this summary.
