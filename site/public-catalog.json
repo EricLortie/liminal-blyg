@@ -1,14 +1,16 @@
 {
   "items": {
     "01m8mp02f3s1pk8sv2sz9tp5en": {
-      "hopper": "devlyg",
+      "hoppers": [
+        "devlyg"
+      ],
       "section": "devlyg",
-      "summary": "An Explorer run through a generated world, and what it took to make the commands, the match and the evidence legible.",
-      "title": "From the Operator Wall into the world"
+      "summary": "An AI agent steers an Explorer through a generated world for a minute, and falls twice.",
+      "title": "An AI agent goes exploring, and falls twice"
     },
     "0ae7gam8t9ezfr30mvc9zmzgbp": {
       "section": "devlyg",
-      "summary": "A week of match history produced 20,790 ad-hoc records marked Abandoned. Following the count back to the originals changed what the weekly report asks the engine to record.",
+      "summary": "A week of match history said 20,790 matches were abandoned. How many players had actually left?",
       "title": "Why 20,790 match records said Abandoned"
     },
     "0f0jwmytf0kmkax309zjpne0mk": {
@@ -16,7 +18,7 @@
         "arena"
       ],
       "section": "experiences",
-      "summary": "Comet beat Orbit 2–1 in a four-bot Cup. The result ledger and replay show how the final unfolded.",
+      "summary": "Comet beat Orbit 2–1 in a four-bot Cup. See how the final unfolded, game by game.",
       "title": "The Hot Patch Release Cup went to a third game"
     },
     "0ryjnjcmsyz4pyvqkg4m2q81h7": {
@@ -24,7 +26,7 @@
         "devlyg"
       ],
       "section": "devlyg",
-      "summary": "The three sides of the strategy mod now change the ground their bases stand on: one lays streets, one raises a ring wall, one grows cover. All three were wired from systems that already existed.",
+      "summary": "The three sides of the strategy game now change the ground their bases stand on: one lays streets, one raises a ring wall, one grows cover.",
       "title": "Three bases that shape their own ground"
     },
     "0ybh43bejhvfptv0ges452h0tr": {
@@ -83,8 +85,8 @@
     "4g1da1parx3k096xp8hwxh4m06": {
       "hopper": "devlyg",
       "section": "devlyg",
-      "summary": "What does a release definition change for someone who wants to fly? Compare Vectorwing and Mainframe.",
-      "title": "What a release changes when the engine stays the same"
+      "summary": "Vectorwing and Mainframe both let you fly. What changes when you choose one over the other?",
+      "title": "Two games with winged flight"
     },
     "4nehwspncxn5mbq9kbwkd3zt61": {
       "hopper": "guides",
@@ -103,8 +105,8 @@
         "devlyg"
       ],
       "section": "devlyg",
-      "summary": "The Liminal is a game engine built as an AI safety research product—like Unity or Unreal in some configurations, like standalone games or live maps in others, running on heavy hubs or lighter devices across parallel alphas and betas.",
-      "title": "Engine, products, hubs, and devices"
+      "summary": "The Liminal is a game engine built as an AI safety research product: an engine in some configurations, a finished game or a live match in your browser in others.",
+      "title": "What kind of thing is The Liminal?"
     },
     "6ydqfg78epc7t7ry8wagx7zw57": {
       "section": "start-here",

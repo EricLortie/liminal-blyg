@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="lw-root" data-lw-theme="editorial" data-lw-density="comfortable" data-lw-version="1.19.0"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Subscribe · The Liminal</title><link rel="alternate" type="application/rss+xml" href="https://ericlortie.github.io/liminal-blyg/feed.xml"><link rel="alternate" type="application/json" href="https://ericlortie.github.io/liminal-blyg/blyg.json"><link rel="canonical" href="https://ericlortie.github.io/liminal-blyg/subscribe/"><link rel="blyg" href="https://ericlortie.github.io/liminal-blyg/blyg.json"><style>/* Liminal web foundation 1.19.0. Local, dependency-free, explicit opt-in. */
+<html lang="en" class="lw-root" data-lw-theme="editorial" data-lw-density="comfortable" data-lw-version="1.20.0"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Subscribe · The Liminal</title><link rel="alternate" type="application/rss+xml" href="https://ericlortie.github.io/liminal-blyg/feed.xml"><link rel="alternate" type="application/json" href="https://ericlortie.github.io/liminal-blyg/blyg.json"><link rel="canonical" href="https://ericlortie.github.io/liminal-blyg/subscribe/"><link rel="blyg" href="https://ericlortie.github.io/liminal-blyg/blyg.json"><style>/* Liminal web foundation 1.20.0. Local, dependency-free, explicit opt-in. */
 .lw-root {
   color-scheme: light;
   /* Editorial art colors, not interchangeable with accessible semantic text. */
@@ -141,6 +141,11 @@
 .lw-root .lw-button[aria-pressed="true"] { background: color-mix(in srgb, var(--lw-accent) 18%, var(--lw-surface)); border-color: var(--lw-accent); color: var(--lw-text); }
 .lw-root .lw-button.is-block { display: flex; width: 100%; }
 .lw-root .lw-button:disabled, .lw-root .lw-button[aria-disabled="true"], .lw-root .lw-input:disabled { opacity: .55; cursor: default; }
+/* 1.20.0: a page's share block: its address as a plain link, then Share and Copy where the browser has them. */
+.lw-root.lw-share, .lw-root .lw-share { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-block: calc(var(--lw-space) * 2) var(--lw-space); padding-block-start: var(--lw-space); border-block-start: 1px solid var(--lw-border); color: var(--lw-muted); font-size: .95rem; }
+.lw-root .lw-share-url { min-width: 0; overflow-wrap: anywhere; }
+.lw-root .lw-share-actions { display: inline-flex; flex-wrap: wrap; gap: .5rem; }
+.lw-root .lw-share-status:empty { display: none; }
 .lw-root .lw-field { display: grid; min-width: 0; gap: .35rem; }
 .lw-root .lw-input { width: 100%; }
 .lw-root .lw-input[aria-invalid="true"] { border-color: var(--lw-danger); }
