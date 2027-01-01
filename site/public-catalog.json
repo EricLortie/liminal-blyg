@@ -41,6 +41,15 @@
       "summary": "Two pictures agreed about the camera and disagreed about the roof. What should one AI coding agent leave for the next?",
       "title": "The roof moved between takes"
     },
+    "1k7gzrkh3v75x8jwswcs29mtkf": {
+      "hoppers": [
+        "guides",
+        "broadcast"
+      ],
+      "section": "guides",
+      "summary": "Five matches to look for, and how to tell who is winning.",
+      "title": "What is on Watch, and how to follow a match"
+    },
     "1rjc3s1ywt50xamxzaksst8vs1": {
       "section": "start-here",
       "summary": "A proposed game uses two rooms and a doorway. Imagine someone comes through to fetch a chair.",

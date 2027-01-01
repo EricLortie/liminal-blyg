@@ -1,4 +1,4 @@
-/* Liminal web foundation 1.20.0. Local, dependency-free, explicit opt-in. */
+/* Liminal web foundation 1.21.0. Local, dependency-free, explicit opt-in. */
 .lw-root {
   color-scheme: light;
   /* Editorial art colors, not interchangeable with accessible semantic text. */
@@ -7,6 +7,9 @@
   --lw-brand-orange: #f06d3d;
   --lw-brand-cyan: #8bdddf;
   --lw-brand-line: #c7ccc7;
+  /* 1.21.0: the public site's gold links and ivory text (deploy/premiere guide.css). */
+  --lw-brand-gold: #fed399;
+  --lw-brand-ivory: #eee9df;
   --lw-bg: #f5f1e8;
   --lw-surface: #fffdf8;
   --lw-surface-raised: #e7e8e0;
